@@ -1,0 +1,97 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-image: url(background.png);
+  margin: auto;
+  max-width: 1000px;
+  width: 80%;
+  font-family: "Schoolbell";
+}
+
+.limited {
+  color: rgb(168, 128, 27);
+}
+
+main {
+  border: 2px solid black;
+  padding-top: 20px;
+  padding-left: 50px;
+  padding-right: 50px;
+  padding-bottom: 20px;
+  background-color: white;
+}
+
+article {
+  display: grid;
+  grid-template-columns: 3fr 2fr;
+}
+
+table {
+  border: 1px solid black;
+  border-collapse: collapse;
+  grid-area: "ta";
+  text-align: center;
+  margin: auto;
+}
+
+tr:nth-child(odd) {
+  background-color: rgb(104, 57, 19);
+}
+
+tr:not(:first-child):nth-child(even) {
+  background-color: #dfb74c;
+}
+
+td,
+tr {
+  border: 1px solid black;
+  padding: 8px;
+}
+
+footer {
+  background-color: rgb(104, 57, 19);
+  border-radius: 6px;
+  text-align: center;
+  grid-area: "f";
+  margin-top: 7px;
+}
+
+img {
+  max-width: 50%;
+  height: auto;
+}
+
+nav {
+  text-align: center;
+  grid-area: "n";
+}
+
+nav a {
+  text-decoration: none;
+  color: rgb(104, 57, 19);
+  border: 1px solid black;
+  border-radius: 5px;
+  background-color: #dfb74c;
+  padding: 5px;
+}
+
+.szoveg {
+  grid-area: "szo";
+}
+
+.kep {
+  grid-area: "k";
+}
+
+@media (max-width: 768px) {
+  body {
+    padding: 15px;
+    width: 100%;
+  }
+  article {
+    display: grid;
+    grid-template-columns: 1fr;
+  }
+}
